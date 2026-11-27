@@ -1,11 +1,11 @@
-TT Player Library v1.6.3
+TT Player Library v1.6.4
 
 Install / host:
 - Upload the contents of this folder to the root of a GitHub Pages repository.
 - Open the HTTPS Pages address in Safari (iPhone) or Chrome (Android).
 - On iPhone: Safari Share > Add to Home Screen.
 
-New in v1.6.3:
+New in v1.6.4:
 - Finnish ranking imports now fill birth year from birth_date when the profile's year is blank.
 - Existing manually entered birth years are preserved during ranking updates.
 - Player profiles and the Club directory can display a saved club logo.
