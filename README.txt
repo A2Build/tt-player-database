@@ -1,11 +1,11 @@
-TT Player Library v1.6.6
+TT Player Library v1.6.8
 
 Install / host:
 - Upload the contents of this folder to the root of a GitHub Pages repository.
 - Open the HTTPS Pages address in Safari (iPhone) or Firefox/Chrome (Android/desktop).
 - On iPhone: Safari Share > Add to Home Screen.
 
-New in v1.6.6:
+New in v1.6.8:
 - Finnish ranking page includes Download all club logos (ZIP). Load/import the Finnish ranking first. The app downloads only logos where the official club_name matches the nested club name, avoiding known mismatches in the source data.
 - Fetch latest ranking now tries the current browser session (cookies included) without saving passwords or access tokens.
 - Ranking search lets you select an individual player and add that player to your personal library. Search the loaded ranking by name or club.
